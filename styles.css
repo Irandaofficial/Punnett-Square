@@ -1,0 +1,27 @@
+*{box-sizing:border-box}html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
+header{padding:14px;background:linear-gradient(90deg,#3b82f6,#06b6d4);color:#fff}
+header h1{margin:0;font-size:18px}header .subtitle{margin:4px 0 0;font-size:13px;opacity:.9}
+.container{display:flex;flex-direction:column;padding:12px;gap:12px}
+@media(min-width:860px){.container{flex-direction:row}}
+.inputs{flex:0 0 320px;background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.inputs label{display:block;margin-bottom:8px;font-size:14px}
+.inputs input[type="text"],.inputs input[type="number"]{width:100%;padding:8px;border:1px solid #ddd;border-radius:6px}
+.row{display:flex;gap:8px;margin-top:8px}
+.row button{flex:1;padding:8px;border-radius:8px;border:0;background:#0ea5e9;color:#fff;font-weight:600}
+.slider-row{margin-top:12px;display:flex;align-items:center;gap:8px}
+#cellSize{flex:1}
+.link-row{margin-top:12px}
+.link-row a{color:#0369a1;font-weight:600;text-decoration:none}
+.output{flex:1;display:flex;flex-direction:column;gap:8px}
+.punnett-wrap{background:#0f172a;border-radius:10px;padding:8px;overflow:auto;flex:1;min-height:320px}
+#punnettCanvas{display:block;background:#fff;border-radius:6px;max-width:100%}
+.legend{padding:6px;background:#fff;border-radius:8px;display:flex;flex-wrap:wrap;gap:8px}
+.legend .item{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:6px;background:#f4f4f5}
+.footer{padding:10px;text-align:center;color:#666;font-size:13px}
+.mc-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;z-index:9999}
+.mc-window{width:92%;max-width:900px;background:#0b1221;padding:12px;border-radius:10px;color:#fff}
+.mc-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.mc-content{background:#071024;padding:10px;border-radius:8px;overflow:auto;max-height:70vh}
+.mc-grid{display:grid;grid-gap:1px;background:#111;padding:4px;border-radius:6px}
+.mc-cell{width:20px;height:20px}
+#mc-close{background:#ef4444;border:0;color:#fff;padding:6px;border-radius:8px}
